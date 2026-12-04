@@ -152,4 +152,4 @@ Learning Rate를 0.5로 증가시킨 추가 반복 실험에서는 기존 LR 0.1
 
 ## 8. 프로젝트 보고서
 
-[프로젝트 보고서 PPT](./report.pptx)
+[프로젝트 보고서 PPT](./report.pdf)
